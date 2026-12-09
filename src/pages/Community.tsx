@@ -8,7 +8,7 @@ const Community = () => {
   };
 
   const joinTelegram = () => {
-    window.open("https://t.me/+mC3KerwdSrM2I0", "_blank");
+    window.open("https://t.me/+mC3KerwdSgtrM2I0", "_blank");
   };
 
   return (
